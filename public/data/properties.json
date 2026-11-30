@@ -9206,6 +9206,14 @@
               "precio_usd_m2": 1850,
               "estatus_legal": "A CONSULTAR",
               "precio_total_usd": 1500350
+            },
+            {
+              "area_m2": 491.6,
+              "frente_m": 20.05,
+              "fondo_m": null,
+              "precio_usd_m2": 1594.79,
+              "estatus_legal": "A CONSULTAR",
+              "precio_total_usd": 783998.76
             }
           ]
         },
@@ -9580,6 +9588,22 @@
               "fondo_m": null,
               "precio_usd_m2": 3000,
               "estatus_legal": "CON TÍTULO"
+            },
+            {
+              "area_m2": 1430,
+              "frente_m": 34,
+              "fondo_m": null,
+              "precio_usd_m2": 2950,
+              "estatus_legal": "A CONSULTAR",
+              "precio_total_usd": 4218500
+            },
+            {
+              "area_m2": 531,
+              "frente_m": 20,
+              "fondo_m": null,
+              "precio_usd_m2": 1192.31,
+              "estatus_legal": "DOCUMENTOS AL DIA",
+              "precio_total_usd": 633116.61
             }
           ]
         },
@@ -11465,6 +11489,13 @@
               "fondo_m": null,
               "precio_usd_m2": 2700,
               "estatus_legal": "DESLINDADO"
+            },
+            {
+              "area_m2": 1046.78,
+              "frente_m": null,
+              "fondo_m": null,
+              "precio_usd_m2": "CONSULTAR",
+              "estatus_legal": "A CONSULTAR"
             }
           ]
         },
@@ -12436,6 +12467,14 @@
               "fondo_m": null,
               "precio_usd_m2": 2352.94,
               "estatus_legal": "CON TÍTULO"
+            },
+            {
+              "area_m2": 980.31,
+              "frente_m": 25.52,
+              "fondo_m": null,
+              "precio_usd_m2": 2400,
+              "estatus_legal": "EN PROCESO DE DETERMINACION DE HEREDEROS",
+              "precio_total_usd": 2352744
             }
           ]
         },
@@ -13999,6 +14038,14 @@
               "precio_usd_m2": 130.76,
               "estatus_legal": "PAPELES EN ORDEN",
               "precio_total_usd": 196134.87
+            },
+            {
+              "area_m2": 1500,
+              "frente_m": 50,
+              "fondo_m": null,
+              "precio_usd_m2": 129.06,
+              "estatus_legal": "PAPELES EN ORDEN",
+              "precio_total_usd": 193587.66
             }
           ]
         },
@@ -14111,6 +14158,71 @@
               "precio_usd_m2": 2560,
               "estatus_legal": "A CONSULTAR",
               "precio_total_usd": 1600000
+            }
+          ]
+        },
+        {
+          "ubicacion": "AUTOVIA DEL ESTE - JUBEY BOCA CHICA",
+          "solares": [
+            {
+              "area_m2": 350000,
+              "frente_m": null,
+              "fondo_m": null,
+              "precio_usd_m2": 38,
+              "estatus_legal": "A CONSULTAR",
+              "precio_total_usd": 13300000
+            }
+          ]
+        },
+        {
+          "ubicacion": "CARRETERA MELLA",
+          "solares": [
+            {
+              "area_m2": 150000,
+              "frente_m": null,
+              "fondo_m": null,
+              "precio_usd_m2": 35,
+              "estatus_legal": "A CONSULTAR",
+              "precio_total_usd": 5250000
+            }
+          ]
+        },
+        {
+          "ubicacion": "HACIA MICHES - PRIMERA LINEA DE PLAYA",
+          "solares": [
+            {
+              "area_m2": 64158,
+              "frente_m": null,
+              "fondo_m": null,
+              "precio_usd_m2": 110,
+              "estatus_legal": "A CONSULTAR",
+              "precio_total_usd": 7057380
+            }
+          ]
+        },
+        {
+          "ubicacion": "JARABACOA - BUENA VISTA",
+          "solares": [
+            {
+              "area_m2": 4907.89,
+              "frente_m": null,
+              "fondo_m": null,
+              "precio_usd_m2": 60,
+              "estatus_legal": "A CONSULTAR",
+              "precio_total_usd": 294473.4
+            }
+          ]
+        },
+        {
+          "ubicacion": "LA CUABA - PROX. CIRCUNVALACION",
+          "solares": [
+            {
+              "area_m2": 246000,
+              "frente_m": null,
+              "fondo_m": null,
+              "precio_usd_m2": 15.42,
+              "estatus_legal": "DESLINDADO",
+              "precio_total_usd": 3793831.17
             }
           ]
         }
